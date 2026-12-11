@@ -3,3 +3,6 @@ SparseConnectivityTracer = "1"
 SparseMatrixColorings = "0.4"
 StaticArrays = "1"
 julia = "1.12.0-1"
+
+["0.1.2-0"]
+LinearAlgebra = "1"
